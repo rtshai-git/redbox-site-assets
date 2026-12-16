@@ -102,6 +102,8 @@
 .rb .rb-consent{margin:0 clamp(18px,1.8vw + 8px,32px);padding:16px 0 14px;border-bottom:1px solid var(--line);font-size:15px;line-height:1.5;color:var(--ink-2)}
 .rb .rb-consent b{color:var(--ink);font-weight:600}
 .rb .rb-consent a{text-decoration:underline}
+.rb .rb-form-note{margin:14px clamp(18px,1.8vw + 8px,32px) 0;font-size:15px;line-height:1.5;color:var(--ink)}
+.rb-form .b24-form-control-label{opacity:.7!important}
 .rb-aside{display:grid;gap:20px;position:sticky;top:96px}
 .rb-box{display:grid;gap:14px;padding:24px;background:var(--bg);border:1px solid var(--line)}
 .rb .rb-box .rb-h3{font-size:18px}
