@@ -165,7 +165,7 @@
 .rb .rb-doc-h .rb-h1{font-size:clamp(28px,3.4vw,46px);overflow-wrap:break-word}
 .rb-toc{display:grid;gap:14px;position:sticky;top:96px;font-size:15px;line-height:1.4}
 .rb .rb-toc ol{list-style:decimal;padding-left:22px;display:grid;gap:8px;color:var(--ink-2)}
-.rb-doc-l{display:grid;gap:40px;max-width:74ch}
+.rb-doc-l{display:grid;gap:40px;max-width:62ch}
 .rb-doc-s{display:grid;gap:14px}
 .rb .rb-doc-s .rb-h3{font-size:22px}
 .rb-band .rb-doc-s .rb-anchor{margin-top:-97px}
